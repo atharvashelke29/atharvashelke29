@@ -95,6 +95,6 @@ Connect With Me
 Email: mb25041@students.iitmandi.ac.in
 
 LinkedIn:
-https://www.linkedin.com/in/atharva-shelke-8b74b5355/
+https://www.linkedin.com/in/atharva-shelke29/
 
 Always learning and improving
