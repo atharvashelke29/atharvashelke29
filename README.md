@@ -4,6 +4,8 @@ MBA Student (Data Science & AI) at IIT Mandi
 Aspiring Finance Professional | Equity Research | Financial Markets  
 India
 
+**Travel portfolio:** [atharvashelke29.github.io](https://atharvashelke29.github.io) — solo across the Himalaya, travelling like a local, not a tourist.
+
 I am an MBA student at IIT Mandi with a strong interest in Finance, Financial Markets, and Data Analytics
 My goal is to build a career in Investment Analysis, Equity Research, and Financial Planning.
 Through my internship and family business experience, I have developed practical skills in:
